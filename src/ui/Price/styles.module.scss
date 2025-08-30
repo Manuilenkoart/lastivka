@@ -1,0 +1,110 @@
+@use "../../styles/variables.module.scss" as vars;
+
+.section {
+  text-align: center;
+  padding-inline: vars.$section-padding;
+}
+.title {
+  color: vars.$title-color;
+  padding-bottom: 48px;
+  font-family: var(--font-oblivion);
+}
+.description {
+  color: vars.$text-color;
+  padding-bottom: 40px;
+}
+
+.buttonGroup {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding-bottom: 32px;
+
+  button {
+    padding: 16px;
+    color: vars.$white;
+    background-color: vars.$background-color;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 12px;
+  }
+  p {
+    color: vars.$background-color;
+  }
+
+  &Discount {
+    background-color: vars.$accent;
+    color: vars.$background-color;
+    margin-left: 12px;
+    padding: 8px;
+    border-radius: 4px;
+  }
+}
+
+.card {
+  position: relative;
+  padding: 24px;
+  padding: 3rem 2.5rem;
+  background-color: vars.$primary-color;
+  min-height: 430px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  text-align: left;
+
+  &Area {
+    display: flex;
+    align-items: center;
+    color: vars.$text-color;
+    font-size: 24px;
+  }
+
+  &Square {
+    &Wrapper {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100px;
+      height: 100px;
+      display: grid;
+      place-items: center;
+      background-color: vars.$white;
+    }
+
+    &Container {
+      width: 60px;
+      height: 60px;
+      background-color: vars.$accent;
+      border: 12px solid vars.$primary-color;
+      display: grid;
+      place-items: center;
+    }
+  }
+
+  &Price {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding-bottom: 24px;
+
+    & > *:first-child {
+      font-size: 24px;
+      color: vars.$background-color;
+    }
+
+    & > *:last-child {
+      font-size: 18px;
+      text-decoration: line-through;
+      color: vars.$danger;
+    }
+  }
+
+  &Duration {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+}
